@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dharshana Devi — Software Engineer</title>
+
+<!-- Bootstrap (layout utilities only — visual design is custom) -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =========================================================
+     NAVBAR
+     ========================================================= -->
+<nav class="site-nav">
+  <div class="wrap">
+    <button class="logo" data-section="home" onclick="showSection('home')">D<span class="dot">.</span>D</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><button data-section="home">Home</button></li>
+      <li><button data-section="skills">Skills</button></li>
+      <li><button data-section="credentials">Credentials</button></li>
+      <li><button data-section="contact">Contact</button></li>
+      <li class="mobile-only-cta"><a class="nav-cta" data-resume href="#">Resume ↓</a></li>
+    </ul>
+
+    <a class="nav-cta" data-resume href="#">Resume <span aria-hidden="true">↓</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+  </div>
+</nav>
+
+<!-- =========================================================
+     HOME
+     ========================================================= -->
+<section class="page-section" id="section-home">
+  <div class="wrap section-pad">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">SOFTWARE ENGINEER · CHENNAI, INDIA</div>
+        <h1 class="headline">Engineering ideas into <span class="accent-italic" style="color:var(--coral)">impact.</span></h1>
+        <p class="lede">I'm Dharshana Devi, a software engineer focused on thoughtful, reliable web applications — from polished interfaces to RESTful back ends.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" id="viewWorkBtn">View my work <span aria-hidden="true">↓</span></button>
+          <a class="link-underline" data-linkedin target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-graphic">
+        <div class="backer"></div>
+        <div class="card">
+          <div class="icon-circle">{ }</div>
+          <div>
+            <div class="avail-row">
+              <span>AVAILABLE FOR OPPORTUNITIES</span>
+              <span>2026</span>
+            </div>
+            <div class="stack-lines" style="margin-top:10px;">
+              Python · React · Django<br>Full-stack development
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SKILLS
+     ========================================================= -->
+<section class="page-section" id="section-skills">
+  <div class="wrap section-pad">
+    <div class="eyebrow">01 / CAPABILITIES</div>
+    <h2 class="headline">Skills with practical <span class="accent-italic">range.</span></h2>
+    <hr class="rule">
+
+    <div class="skill-row">
+      <div class="index">01</div>
+      <div class="title">Languages &amp; data</div>
+      <div class="skill-list">Python · JavaScript (ES6+) · HTML5 · CSS3 · Java Basics · MySQL</div>
+    </div>
+    <div class="skill-row">
+      <div class="index">02</div>
+      <div class="title">Frameworks &amp; Libraries</div>
+      <div class="skill-list">Django · Flask · React.js · React Router · Bootstrap</div>
+    </div>
+    <div class="skill-row">
+      <div class="index">03</div>
+      <div class="title">Architecture</div>
+      <div class="skill-list">RESTful API design &amp; integration · Object-oriented design</div>
+    </div>
+    <div class="skill-row">
+      <div class="index">04</div>
+      <div class="title">Engineering practice</div>
+      <div class="skill-list">Debugging · Troubleshooting · Code documentation · Agile / Scrum</div>
+    </div>
+    <div class="skill-row">
+      <div class="index">05</div>
+      <div class="title">Tools &amp; Platforms</div>
+      <div class="skill-list">Git · GitHub · VS Code · Postman · AWS S3</div>
+    </div>
+    <div class="skill-row">
+      <div class="index">06</div>
+      <div class="title">Automation</div>
+      <div class="skill-list">PLC · HMI · Antenna design · IoT basics</div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CREDENTIALS
+     ========================================================= -->
+<section class="page-section section-dark" id="section-credentials">
+  <div class="wrap section-pad">
+    <div class="eyebrow">02 / CREDENTIALS</div>
+    <h2 class="headline">Experience, made <span class="accent-italic">visible.</span></h2>
+    <p class="lede">Explore my professional journey, selected work and continued learning.</p>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="internships">Internships</button>
+      <button class="tab-btn" data-tab="projects">Projects</button>
+      <button class="tab-btn" data-tab="workshops">Workshops</button>
+      <button class="tab-btn" data-tab="certifications">Certifications</button>
+      <button class="tab-btn" data-tab="training">Training</button>
+    </div>
+    <hr class="rule" style="margin-top:0;">
+
+    <!-- Internships -->
+    <div class="tab-panel active" id="tab-internships">
+      <div class="timeline-entry">
+        <div class="date">Feb 2026 — Mar 2026</div>
+        <div>
+          <div class="company">Codtech IT Solutions Pvt. Ltd.</div>
+          <div class="role">Python Programming Intern</div>
+          <p class="desc">Delivered automation scripts, refactored production code and collaborated using Git-based workflows.</p>
+          <div class="pill-row">
+            <button class="pill" onclick="openProjectFromPill('spam-detection')">Spam Email Detection ↗</button>
+            <button class="pill" onclick="openProjectFromPill('ai-chatbot')">AI Chatbot ↗</button>
+            <button class="pill" onclick="openProjectFromPill('auto-report')">Automated Reports ↗</button>
+            <button class="pill" onclick="openProjectFromPill('weather')">OpenWeatherMap ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-entry">
+        <div class="date">Oct 2025 — Feb 2026</div>
+        <div>
+          <div class="company">Vinsup Infotech Pvt. Ltd.</div>
+          <div class="role">Python Full Stack Development Intern</div>
+          <p class="desc">Developed Django back-end features and REST APIs integrated with MySQL in an Agile environment.</p>
+          <div class="pill-row">
+            <button class="pill" onclick="openProjectFromPill('pennypilot')">PennyPilot ↗</button>
+            <button class="pill" onclick="openProjectFromPill('yumstop')">YumStop ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-entry">
+        <div class="date">Feb 2025 — May 2025</div>
+        <div>
+          <div class="company">Infotact Solutions</div>
+          <div class="role">Web Development Intern</div>
+          <p class="desc">Built a responsive role-based LMS portal with course management and student-progress views.</p>
+          <div class="pill-row">
+            <button class="pill" onclick="openProjectFromPill('edunexus')">EduNexus LMS ↗</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="tab-panel" id="tab-projects">
+      <div class="project-grid" id="projectGrid"><!-- injected by script.js --></div>
+    </div>
+
+    <!-- Workshops -->
+    <div class="tab-panel" id="tab-workshops">
+      <div id="workshopList"><!-- injected by script.js --></div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="tab-panel" id="tab-certifications">
+      <div id="certList"><!-- injected by script.js --></div>
+    </div>
+
+    <!-- Training -->
+    <div class="tab-panel" id="tab-training">
+      <div id="trainingList"><!-- injected by script.js --></div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CONTACT
+     ========================================================= -->
+<section class="page-section" id="section-contact">
+  <div class="wrap section-pad">
+    <div class="eyebrow">03 / CONTACT</div>
+    <h2 class="headline">Let's make something <span class="accent-italic">useful.</span></h2>
+    <p class="lede">Have an opportunity, an idea, or a project worth building? I'd love to hear about it.</p>
+
+    <div class="contact-grid">
+      <div>
+        <a class="btn btn-primary" data-mailto href="#">Hire me <span aria-hidden="true">↗</span></a>
+        <div class="contact-fallback">
+          Mail app not available?
+          <button id="copyEmailBtn">Copy email address</button>
+          <span class="copied-msg" id="copiedMsg"></span>
+        </div>
+      </div>
+
+      <div class="contact-info">
+        <p><a class="strong" data-mailto href="#" data-email-text></a></p>
+        <p><a data-tel href="#" data-phone-text></a></p>
+        <p><a class="strong" data-linkedin target="_blank" rel="noopener">LinkedIn profile ↗</a></p>
+        <p class="muted-line">Chennai, Tamil Nadu, India</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="logo" style="cursor:default;">D<span class="dot">.</span>D</div>
+    <div class="copy">© 2026 Dharshana Devi. Built with intention.</div>
+    <button class="back-top" id="backTopBtn">Back to top ↑</button>
+  </div>
+</footer>
+
+<!-- =========================================================
+     MODAL (project / workshop / certification / training)
+     ========================================================= -->
+<div class="modal-backdrop-custom" id="modalBackdrop">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <div class="modal-body">
+      <div class="modal-label" id="modalLabel"></div>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-desc" id="modalDesc"></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
